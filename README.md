@@ -53,7 +53,7 @@ nrf54l15-course-code/
 
 ## Software Requirements
 
-- **nRF Connect SDK** v2.9.0 or later
+- **nRF Connect SDK** v3.2.0 or later (built and tested with v3.2.0)
 - **Segger J-Link** drivers
 - **VS Code** with nRF Connect extension (recommended)
 
